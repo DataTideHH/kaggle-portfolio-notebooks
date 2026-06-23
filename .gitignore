@@ -1,0 +1,31 @@
+# Python / Jupyter
+.ipynb_checkpoints/
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# Local data
+data/raw/
+data/processed/
+*.csv
+*.tsv
+*.xlsx
+*.parquet
+*.sqlite
+*.db
+*.duckdb
+*.zip
+
+# Credentials / local config
+.kaggle/
+kaggle.json
+credentials.json
+access_token
+.env
+
+# macOS
+.DS_Store
+
+# Local backups
+*backup*
